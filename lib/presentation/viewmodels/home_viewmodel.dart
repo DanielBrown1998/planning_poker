@@ -85,7 +85,8 @@ class HomeViewModel extends ChangeNotifier {
   /// Joins an existing session
   Future<bool> joinSession({
     required String sessionKey,
-    required String playerName,
+    required String playerName, 
+    
   }) async {
     _emit(const HomeLoading());
 
